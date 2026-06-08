@@ -631,7 +631,8 @@ button {
 
     .header-info__logo img,
     .site-footer__logo img {
-        width: 145px;
+         width: 160px;
+         height: auto;
     }
 
     .movies-grid {

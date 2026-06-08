@@ -2,7 +2,7 @@
     <section class="site-footer__top">
         <div class="container site-footer__top-inner">
             <a href="{{ route('home') }}" class="site-footer__logo" aria-label="Komek By Ticket">
-                <img src="{{ Vite::asset('resources/images/logo.svg') }}" alt="Komek By Ticket">
+                <img src="{{ Vite::asset('resources/images/logo.png') }}" alt="Komek By Ticket">
             </a>
 
             <div class="site-footer__contacts">

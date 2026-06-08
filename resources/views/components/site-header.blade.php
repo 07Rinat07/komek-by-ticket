@@ -5,7 +5,7 @@
     <section class="header-info">
         <div class="container header-info__inner">
             <a href="{{ route('home') }}" class="header-info__logo" aria-label="Komek By Ticket">
-                <img src="{{ Vite::asset('resources/images/logo.svg') }}" alt="Komek By Ticket">
+                <img src="{{ Vite::asset('resources/images/logo.png') }}" alt="Komek By Ticket">
             </a>
 
             <div class="header-info__item">
