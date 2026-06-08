@@ -1,0 +1,7 @@
+<svg width="58" height="36" viewBox="0 0 58 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mastercard">
+  <rect width="58" height="36" rx="5" fill="none"/>
+  <circle cx="23" cy="18" r="12" fill="#EB001B"/>
+  <circle cx="35" cy="18" r="12" fill="#F79E1B" fill-opacity="0.96"/>
+  <path d="M29 8.3C31.55 10.48 33.17 13.72 33.17 18C33.17 22.28 31.55 25.52 29 27.7C26.45 25.52 24.83 22.28 24.83 18C24.83 13.72 26.45 10.48 29 8.3Z" fill="#FF5F00"/>
+  <text x="29" y="33" text-anchor="middle" fill="#D8E5E9" font-family="Arial, Helvetica, sans-serif" font-size="5" font-weight="700">mastercard</text>
+</svg>
